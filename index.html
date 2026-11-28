@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Papel & Color: tu tienda de papelería creativa.">
+    <title>Papel & Color | Papelería Creativa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar">
+        ✨ ¡Bienvenido a Papel & Color! Envíos gratis en compras mayores a $799 ✨
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <header class="header">
+        <a href="#inicio" class="logo">
+            <span class="logo-icon">✿</span>
+            Papel <span>& Color</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#promociones">Promociones</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button class="cart-button" id="cartButton">
+            🛒 <span>Carrito</span>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="eyebrow">✦ UN MUNDO LLENO DE CREATIVIDAD ✦</span>
+
+                <h1>
+                    ¡Haz que tus ideas
+                    <span>cobren vida!</span>
+                </h1>
+
+                <p>
+                    Encuentra todo lo que necesitas para escribir,
+                    organizar, crear y llenar tu mundo de color.
+                    ¡Tu creatividad comienza aquí!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#productos" class="btn btn-primary">
+                        Explorar productos →
+                    </a>
+                    <a href="#nosotros" class="btn btn-outline">
+                        Conócenos
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>+500</strong>
+                        <span>Productos</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Creatividad</span>
+                    </div>
+                    <div>
+                        <strong>★★★★★</strong>
+                        <span>Calidad</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900"
+                    alt="Escritorio creativo con artículos de papelería"
+                >
+                <div class="floating-card">
+                    <span>🌸</span>
+                    <div>
+                        <strong>Inspírate cada día</strong>
+                        <small>Pequeños detalles, grandes ideas.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORÍAS -->
+        <section class="categories section-padding">
+            <div class="section-heading">
+                <span class="eyebrow">DESCUBRE TU ESTILO</span>
+                <h2>Explora nuestras categorías</h2>
+                <p>Todo lo que necesitas para crear algo increíble.</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="#productos" class="category-card" data-category="cuadernos">
+                    <div class="category-icon pink">📒</div>
+                    <h3>Cuadernos</h3>
+                    <span>Organiza tus ideas →</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="escritura">
+                    <div class="category-icon yellow">🖊️</div>
+                    <h3>Escritura</h3>
+                    <span>Escribe con estilo →</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="arte">
+                    <div class="category-icon purple">🎨</div>
+                    <h3>Arte y dibujo</h3>
+                    <span>Libera tu creatividad →</span>
+                </a>
+
+                <a href="#productos" class="category-card" data-category="accesorios">
+                    <div class="category-icon green">✨</div>
+                    <h3>Accesorios</h3>
+                    <span>Detalles especiales →</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- PRODUCTOS -->
+        <section class="products section-padding" id="productos">
+            <div class="section-heading">
+                <span class="eyebrow">NUESTRO CATÁLOGO</span>
+                <h2>Productos favoritos</h2>
+                <p>Encuentra tus nuevos artículos favoritos.</p>
+            </div>
+
+            <div class="catalog-controls">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="🔎 Buscar productos..."
+                    aria-label="Buscar productos"
+                >
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="todos">Todos</button>
+                    <button class="filter-btn" data-filter="cuadernos">Cuadernos</button>
+                    <button class="filter-btn" data-filter="escritura">Escritura</button>
+                    <button class="filter-btn" data-filter="arte">Arte</button>
+                    <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <article class="product-card" data-category="cuadernos" data-name="cuaderno aesthetic">
+                    <div class="product-image">
+                        <span class="product-tag">POPULAR</span>
+                        <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600" alt="Cuaderno de diseño">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">CUADERNOS</span>
+                        <h3>Cuaderno Aesthetic</h3>
+                        <p>Diseño elegante, 100 hojas.</p>
+                        <div class="product-bottom">
+                            <strong>$129.00</strong>
+                            <button class="add-cart" data-name="Cuaderno Aesthetic" data-price="129">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="escritura" data-name="set de marcadores pastel">
+                    <div class="product-image">
+                        <span class="product-tag sale">OFERTA</span>
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Material de arte y colores">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ESCRITURA</span>
+                        <h3>Set de Marcadores Pastel</h3>
+                        <p>Colores suaves, paquete de 6.</p>
+                        <div class="product-bottom">
+                            <strong>$89.00</strong>
+                            <button class="add-cart" data-name="Set de Marcadores Pastel" data-price="89">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="arte" data-name="kit de pintura">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Materiales de pintura">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ARTE</span>
+                        <h3>Kit de Pintura</h3>
+                        <p>Ideal para artistas creativos.</p>
+                        <div class="product-bottom">
+                            <strong>$199.00</strong>
+                            <button class="add-cart" data-name="Kit de Pintura" data-price="199">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accesorios" data-name="washi tapes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=600" alt="Material creativo">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESORIOS</span>
+                        <h3>Washi Tapes</h3>
+                        <p>Decoración para tus apuntes.</p>
+                        <div class="product-bottom">
+                            <strong>$59.00</strong>
+                            <button class="add-cart" data-name="Washi Tapes" data-price="59">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="escritura" data-name="plumas de gel">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600" alt="Plumas para escribir">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ESCRITURA</span>
+                        <h3>Plumas de Gel</h3>
+                        <p>Escritura suave y precisa.</p>
+                        <div class="product-bottom">
+                            <strong>$75.00</strong>
+                            <button class="add-cart" data-name="Plumas de Gel" data-price="75">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="cuadernos" data-name="planner semanal">
+                    <div class="product-image">
+                        <span class="product-tag">NUEVO</span>
+                        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=600" alt="Agenda y planificación">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">CUADERNOS</span>
+                        <h3>Planner Semanal</h3>
+                        <p>Organiza tus actividades.</p>
+                        <div class="product-bottom">
+                            <strong>$149.00</strong>
+                            <button class="add-cart" data-name="Planner Semanal" data-price="149">+ Agregar</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults" hidden>
+                No encontramos productos con esa búsqueda. 💗
+            </p>
+        </section>
+
+        <!-- PROMOCIÓN -->
+        <section class="promo section-padding" id="promociones">
+            <div class="promo-content">
+                <span class="eyebrow">UNA OFERTA ESPECIAL PARA TI</span>
+                <h2>¡Llena tu vida de color!</h2>
+                <p>
+                    Descubre nuestra colección de artículos creativos
+                    y encuentra todo para comenzar un nuevo proyecto.
+                </p>
+                <a href="#productos" class="btn btn-primary">
+                    Ver colección →
+                </a>
+            </div>
+            <div class="promo-decoration">
+                <span>🌷</span>
+                <span>✏️</span>
+                <span>💗</span>
+                <span>📚</span>
+            </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section class="about section-padding" id="nosotros">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800" alt="Espacio de trabajo creativo">
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">SOBRE NOSOTROS</span>
+                <h2>Más que papelería, un espacio para crear.</h2>
+                <p>
+                    En Papel & Color creemos que cada idea merece
+                    convertirse en algo extraordinario.
+                </p>
+                <p>
+                    Somos una papelería dedicada a ofrecer productos
+                    originales, bonitos y funcionales para estudiantes,
+                    artistas y amantes de la organización.
+                </p>
+                <div class="about-features">
+                    <span>✓ Productos de calidad</span>
+                    <span>✓ Diseños originales</span>
+                    <span>✓ Atención personalizada</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUSCRIPCIÓN -->
+        <section class="newsletter section-padding" id="contacto">
+            <div class="newsletter-content">
+                <span class="eyebrow">¡NO TE PIERDAS NADA!</span>
+                <h2>Un poquito de inspiración en tu correo 💌</h2>
+                <p>Suscríbete para conocer novedades, ofertas y productos.</p>
+
+                <form id="newsletterForm">
+                    <input
+                        type="email"
+                        id="emailInput"
+                        placeholder="Tu correo electrónico"
+                        required
+                    >
+                    <button type="submit" class="btn btn-primary">
+                        Suscribirme
+                    </button>
+                </form>
+                <p id="newsletterMessage" class="form-message"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-brand">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">✿</span>
+                Papel <span>& Color</span>
+            </a>
+            <p>Un mundo de ideas, colores y creatividad.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explora</h3>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Contacto</h3>
+            <a href="mailto:hola@papelycolor.com">hola@papelycolor.com</a>
+            <span>Ciudad de México, México</span>
+            <span>Instagram · Facebook</span>
+        </div>
+
+        <div class="copyright">
+            © 2026 Papel & Color. Todos los derechos reservados. 💗
+        </div>
+    </footer>
+
+    <!-- CARRITO LATERAL -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>🛒 Mi carrito</h2>
+            <button id="closeCart" aria-label="Cerrar carrito">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Tu carrito está vacío 🌸</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutButton">
+                Finalizar compra
+            </button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
